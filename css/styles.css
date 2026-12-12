@@ -774,8 +774,6 @@ p { margin: 0 0 1em; }
   .faq-list {
     max-width: none;
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: repeat(8, auto);
-    grid-auto-flow: column;
     align-items: start;
     column-gap: 1rem;
   }
