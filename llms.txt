@@ -6,9 +6,11 @@
 
 - [Home](https://ashifrozengoods.com/): Shop overview, Maxim delivery, customer reviews, and how to order.
 - [Menu](https://ashifrozengoods.com/menu/): Photo-and-price list for tuna, processed tuna, salmon, imported steaks, and in-store sushi add-ons, plus thawing notes.
+- [Wholesale](https://ashifrozengoods.com/wholesale/): Frozen seafood and meat supply for Iloilo cafés, restaurants, caterers, and food businesses. Message or call for current availability. No public wholesale price list.
 - [About](https://ashifrozengoods.com/about/): What the shop sells, the shop background, and how to buy.
 - [Contact](https://ashifrozengoods.com/contact/): Address, hours, phone, email, map, and Messenger.
-- [Guides](https://ashifrozengoods.com/guides/): Articles about buying sashimi and other frozen seafood in Iloilo.
+- [Guides](https://ashifrozengoods.com/guides/): Articles about buying and cooking frozen seafood from the Pavia shop.
+- [How to Cook Tuna Panga: Inihaw and Sinigang](https://ashifrozengoods.com/guides/how-to-cook-tuna-panga/): How to thaw and cook tuna panga as inihaw or sinigang, and which panga cuts are on the Menu.
 - [Noche Buena Seafood Ideas from a Pavia Frozen Shop](https://ashifrozengoods.com/guides/noche-buena-seafood-ideas/): Tuna, salmon, and steak ideas for a Christmas meal at home from the Pavia shop.
 - [Where to Buy Sashimi-Grade Tuna in Iloilo](https://ashifrozengoods.com/guides/sashimi-grade-tuna-iloilo/): Tuna Sashimi (200g - Sliced) and Tuna Saku Bar for Sashimi at the Pavia shop.
 
