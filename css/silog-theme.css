@@ -307,7 +307,14 @@ p.section-kicker { color: #FFF8ED; }
   border-bottom: 6px solid var(--sb-gold);
 }
 .xmas-band h2 { color: #FFF8ED; font-family: var(--display); }
-.xmas-band p { color: #FFF8ED; font-weight: 600; }
+.xmas-band p,
+.xmas-band li { color: #FFF8ED; font-weight: 600; }
+.xmas-band ul {
+  margin: 0.35rem auto 0.15rem;
+  padding-left: 1.2rem;
+  max-width: 28rem;
+  text-align: left;
+}
 
 /* ---------- Delivery ---------- */
 .delivery-box {
