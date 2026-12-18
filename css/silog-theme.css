@@ -664,6 +664,11 @@ p.reviews-label { font-size: 0.8125rem; }
     overflow-wrap: break-word;
     max-width: 100%;
   }
+  .hero-place {
+    display: block;
+    white-space: nowrap;
+    line-height: 1.35;
+  }
   .hero { overflow: visible; }
   .site-header,
   .header-inner,
