@@ -654,3 +654,49 @@ p.reviews-label { font-size: 0.8125rem; }
   .hero-badge span { font-size: 0.9375rem; }
   .review-note { font-size: 0.9375rem; }
 }
+
+/* Narrow phones: wrap the hero line and keep the round logo fully visible */
+@media (max-width: 900px) {
+  .hero-copy { min-width: 0; max-width: 100%; }
+  .hero-brand,
+  .hero-subtitle {
+    white-space: normal;
+    overflow-wrap: break-word;
+    max-width: 100%;
+  }
+  .hero { overflow: visible; }
+  .site-header,
+  .header-inner,
+  .brand {
+    overflow: visible;
+  }
+  .site-header {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .header-inner {
+    min-height: 76px;
+    align-items: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .brand { align-items: center; }
+  .brand-logo {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    min-height: 48px;
+    max-width: 48px;
+    max-height: none;
+    flex: 0 0 48px;
+    object-fit: contain;
+    object-position: center;
+    align-self: center;
+  }
+  .brand-name {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    line-height: 1.15;
+  }
+}
