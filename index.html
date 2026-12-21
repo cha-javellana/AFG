@@ -11,6 +11,9 @@
   </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <title>Frozen Foods &amp; Seafood in Pavia, Iloilo — Tuna, Salmon, Sashimi &amp; Steaks | Ashi's Frozen Goods</title>
   <meta name="description" content="Order frozen GenSan tuna, salmon, sashimi, and imported steaks in Pavia, Iloilo. Same-day delivery via Maxim, GrabMart, or message Ashi's Frozen Goods on Messenger.">
   <link rel="canonical" href="https://ashifrozengoods.com/">
@@ -22,8 +25,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=faq2">
-  <link rel="stylesheet" href="css/silog-theme.css?v=2">
+  <link rel="stylesheet" href="css/styles.css?v=opt1">
+  <link rel="stylesheet" href="css/silog-theme.css?v=opt1">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -282,7 +285,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="./">
-        <img class="brand-logo" src="images/logo.png?v=domain1" alt="Ashi's Frozen Goods" width="48" height="48">
+        <picture class="brand-logo-picture"><source type="image/webp" srcset="images/logo-nav.webp"><img class="brand-logo" src="images/logo-nav.png" alt="Ashi's Frozen Goods" width="48" height="48" decoding="async"></picture>
         <span class="brand-text">
           <span class="brand-name">Ashi's Frozen Goods</span>
           <span class="brand-tag">Pavia, Iloilo</span>
@@ -325,8 +328,9 @@
         </div>
         <div class="hero-panel">
           <picture>
-            <source srcset="images/hero-storefront.webp" type="image/webp">
-            <img src="images/hero-storefront.jpg" alt="Ashi&#x27;s Frozen Goods storefront at AC Arcade Building, Pavia, Iloilo" width="900" height="1200" data-fallback="images/placeholder.svg">
+            <source media="(min-width: 901px)" type="image/webp" srcset="images/hero-storefront-480.webp 480w, images/hero-storefront-800.webp 800w" sizes="(min-width: 901px) 42vw, 1px">
+            <source media="(min-width: 901px)" srcset="images/hero-storefront.jpg">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Ashi&#x27;s Frozen Goods storefront at AC Arcade Building, Pavia, Iloilo" width="900" height="1200" decoding="async">
           </picture>
           <div class="hero-badge">
             <strong>Open daily</strong>
@@ -348,7 +352,7 @@
         </div>
         <div class="cat-grid cat-grid-4">
           <a class="cat-card" href="menu/#tuna">
-            <img src="images/sel-tuna.jpg" alt="GenSan tuna, panga, sashimi, and steaks from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" data-fallback="images/placeholder.svg">
+            <picture><source type="image/webp" srcset="images/sel-tuna-480.webp 480w, images/sel-tuna-800.webp 800w" sizes="(max-width: 900px) 92vw, 280px"><img src="images/sel-tuna.jpg" alt="GenSan tuna, panga, sashimi, and steaks from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" width="800" height="533" loading="lazy" decoding="async" data-fallback="images/placeholder.svg"></picture>
             <div class="cat-card-body">
               <h3>Tuna</h3>
               <p>Panga, sashimi, saku, steaks &amp; more</p>
@@ -356,7 +360,7 @@
             </div>
           </a>
           <a class="cat-card" href="menu/#processed-tuna">
-            <img src="images/sel-processed.jpg?v=processed2" alt="Fried lumpia spring rolls from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" data-fallback="images/placeholder.svg">
+            <picture><source type="image/webp" srcset="images/sel-processed-480.webp 480w, images/sel-processed-800.webp 800w" sizes="(max-width: 900px) 92vw, 280px"><img src="images/sel-processed.jpg" alt="Fried lumpia spring rolls from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" width="800" height="532" loading="lazy" decoding="async" data-fallback="images/placeholder.svg"></picture>
             <div class="cat-card-body">
               <h3>Processed Tuna</h3>
               <p>Lumpia, chorizo, sisig, skin pop &amp; more</p>
@@ -364,7 +368,7 @@
             </div>
           </a>
           <a class="cat-card" href="menu/#salmon">
-            <img src="images/sel-salmon.jpg" alt="Salmon sashimi, loin, steaks, and belly from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" data-fallback="images/placeholder.svg">
+            <picture><source type="image/webp" srcset="images/sel-salmon-480.webp 480w, images/sel-salmon-800.webp 800w" sizes="(max-width: 900px) 92vw, 280px"><img src="images/sel-salmon.jpg" alt="Salmon sashimi, loin, steaks, and belly from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" width="800" height="533" loading="lazy" decoding="async" data-fallback="images/placeholder.svg"></picture>
             <div class="cat-card-body">
               <h3>Salmon</h3>
               <p>Sashimi, loin, steaks, belly &amp; fillets</p>
@@ -372,7 +376,7 @@
             </div>
           </a>
           <a class="cat-card" href="menu/#steaks">
-            <img src="images/sel-steak.jpg" alt="Imported USDA, Brazilian, and Australian steaks from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" data-fallback="images/placeholder.svg">
+            <picture><source type="image/webp" srcset="images/sel-steak-480.webp 480w, images/sel-steak-800.webp 800w" sizes="(max-width: 900px) 92vw, 280px"><img src="images/sel-steak.jpg" alt="Imported USDA, Brazilian, and Australian steaks from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" width="800" height="800" loading="lazy" decoding="async" data-fallback="images/placeholder.svg"></picture>
             <div class="cat-card-body">
               <h3>Imported Steaks</h3>
               <p>USDA, Brazilian, Aussie &amp; wagyu cubes</p>
@@ -424,7 +428,7 @@
       <div class="container">
         <div class="delivery-box">
           <figure class="delivery-photo">
-            <img src="images/delivery-maxim.jpg" alt="Maxim rider ready to deliver from Ashi&#x27;s Frozen Goods in Pavia" width="1280" height="720">
+            <picture><source type="image/webp" srcset="images/delivery-maxim-480.webp 480w, images/delivery-maxim-800.webp 800w" sizes="(max-width: 900px) 92vw, 560px"><img src="images/delivery-maxim.jpg" alt="Maxim rider ready to deliver from Ashi&#x27;s Frozen Goods in Pavia" width="1200" height="675" loading="lazy" decoding="async"></picture>
           </figure>
           <div class="delivery-copy">
             <h2 id="delivery-heading">Delivery made easy</h2>
@@ -456,7 +460,7 @@
         
         <div class="product-media">
           <span class="badge">Best Seller</span>
-          <img src="images/tuna-panga-regular.jpg" alt="Tuna Panga (Regular) from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" loading="lazy" data-fallback="images/placeholder.svg">
+          <picture><source type="image/webp" srcset="images/tuna-panga-regular-480.webp 480w, images/tuna-panga-regular-800.webp 800w" sizes="(max-width: 700px) 46vw, 220px"><img src="images/tuna-panga-regular.jpg" alt="Tuna Panga (Regular) from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" width="800" height="800" loading="lazy" decoding="async" data-fallback="images/placeholder.svg"></picture>
         </div>
         <div class="product-body">
           <h3>Tuna Panga (Regular)</h3>
@@ -469,7 +473,7 @@
         
         <div class="product-media">
           <span class="badge">Best Seller</span>
-          <img src="images/tuna-sashimi.jpg" alt="Tuna Sashimi (200g - Sliced) from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" loading="lazy" data-fallback="images/placeholder.svg">
+          <picture><source type="image/webp" srcset="images/tuna-sashimi-480.webp 384w, images/tuna-sashimi-800.webp 640w" sizes="(max-width: 700px) 46vw, 220px"><img src="images/tuna-sashimi.jpg" alt="Tuna Sashimi (200g - Sliced) from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" width="640" height="800" loading="lazy" decoding="async" data-fallback="images/placeholder.svg"></picture>
         </div>
         <div class="product-body">
           <h3>Tuna Sashimi (200g - Sliced)</h3>
@@ -482,7 +486,7 @@
         
         <div class="product-media">
           <span class="badge">Best Seller</span>
-          <img src="images/tuna-saku-bar.jpg" alt="Tuna Saku Bar (Sashimi) from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" loading="lazy" data-fallback="images/placeholder.svg">
+          <picture><source type="image/webp" srcset="images/tuna-saku-bar-480.webp 384w, images/tuna-saku-bar-800.webp 640w" sizes="(max-width: 700px) 46vw, 220px"><img src="images/tuna-saku-bar.jpg" alt="Tuna Saku Bar (Sashimi) from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" width="640" height="800" loading="lazy" decoding="async" data-fallback="images/placeholder.svg"></picture>
         </div>
         <div class="product-body">
           <h3>Tuna Saku Bar (Sashimi)</h3>
@@ -495,7 +499,7 @@
         
         <div class="product-media">
           <span class="badge">Best Seller</span>
-          <img src="images/salmon-loin-sashimi.jpg" alt="Salmon Loin Sashimi (500g) from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" loading="lazy" data-fallback="images/placeholder.svg">
+          <picture><source type="image/webp" srcset="images/salmon-loin-sashimi-480.webp 384w, images/salmon-loin-sashimi-800.webp 640w" sizes="(max-width: 700px) 46vw, 220px"><img src="images/salmon-loin-sashimi.jpg" alt="Salmon Loin Sashimi (500g) from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" width="640" height="800" loading="lazy" decoding="async" data-fallback="images/placeholder.svg"></picture>
         </div>
         <div class="product-body">
           <h3>Salmon Loin Sashimi (500g)</h3>
@@ -508,7 +512,7 @@
         
         <div class="product-media">
           <span class="badge">Best Seller</span>
-          <img src="images/salmon-belly-strips.jpg" alt="Salmon Belly Strips (500g) from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" loading="lazy" data-fallback="images/placeholder.svg">
+          <picture><source type="image/webp" srcset="images/salmon-belly-strips-480.webp 384w, images/salmon-belly-strips-800.webp 640w" sizes="(max-width: 700px) 46vw, 220px"><img src="images/salmon-belly-strips.jpg" alt="Salmon Belly Strips (500g) from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" width="640" height="800" loading="lazy" decoding="async" data-fallback="images/placeholder.svg"></picture>
         </div>
         <div class="product-body">
           <h3>Salmon Belly Strips (500g)</h3>
@@ -521,7 +525,7 @@
         
         <div class="product-media">
           <span class="badge">Best Seller</span>
-          <img src="images/usda-ribeye-thin.jpg" alt="USDA Angus Prime Ribeye (5 Thin Slices - 1 kg) from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" loading="lazy" data-fallback="images/placeholder.svg">
+          <picture><source type="image/webp" srcset="images/usda-ribeye-thin-480.webp 480w, images/usda-ribeye-thin-800.webp 800w" sizes="(max-width: 700px) 46vw, 220px"><img src="images/usda-ribeye-thin.jpg" alt="USDA Angus Prime Ribeye (5 Thin Slices - 1 kg) from Ashi&#x27;s Frozen Goods in Pavia, Iloilo" width="800" height="600" loading="lazy" decoding="async" data-fallback="images/placeholder.svg"></picture>
         </div>
         <div class="product-body">
           <h3>USDA Angus Prime Ribeye (5 Thin Slices - 1 kg)</h3>
@@ -975,6 +979,6 @@
     <span class="messenger-fab-icon" aria-hidden="true">Messenger</span>
     <span class="messenger-fab-label">Message us</span>
   </a>
-  <script src="js/main.js?v=deliverybox1"></script>
+  <script src="js/main.js?v=opt1"></script>
 </body>
 </html>

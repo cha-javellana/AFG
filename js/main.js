@@ -14,6 +14,21 @@
     });
   }
 
+  document.querySelectorAll(".watch-facade").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var src = btn.getAttribute("data-embed");
+      var title = btn.getAttribute("data-title") || "Facebook Reel";
+      if (!src) return;
+      var iframe = document.createElement("iframe");
+      iframe.src = src;
+      iframe.title = title;
+      iframe.loading = "lazy";
+      iframe.allow = "autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share";
+      iframe.allowFullscreen = true;
+      btn.replaceWith(iframe);
+    });
+  });
+
   document.querySelectorAll("img[data-fallback]").forEach(function (img) {
     img.addEventListener("error", function onErr() {
       img.removeEventListener("error", onErr);

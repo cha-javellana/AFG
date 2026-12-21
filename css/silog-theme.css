@@ -698,6 +698,14 @@ p.reviews-label { font-size: 0.8125rem; }
     padding-bottom: 8px;
   }
   .brand { align-items: center; }
+  .brand-logo-picture {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    min-height: 48px;
+    flex: 0 0 48px;
+    align-self: center;
+  }
   .brand-logo {
     width: 48px;
     height: 48px;
