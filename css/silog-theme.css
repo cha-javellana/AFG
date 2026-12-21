@@ -509,6 +509,18 @@ main.section > article.prose > h1,
   box-shadow: 0 10px 26px rgba(87, 27, 2, 0.12);
 }
 .guide-dl dt { color: var(--sb-red); }
+.guide-table-wrap {
+  border: 2px solid var(--sb-peach);
+  border-radius: 16px;
+  background: var(--sb-cream-2);
+}
+.guide-table th {
+  color: var(--sb-cocoa);
+  background: var(--sb-peach);
+}
+.guide-table td { color: var(--sb-cocoa); }
+.guide-table th,
+.guide-table td { border-bottom-color: var(--sb-line); }
 
 /* ---------- Panels / about / contact ---------- */
 .panel, .mv-card {
