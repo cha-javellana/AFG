@@ -374,6 +374,12 @@ p.section-kicker { color: #FFF8ED; }
   box-shadow: 0 4px 10px rgba(87, 27, 2, 0.22);
   transform: rotate(-4deg);
 }
+.badge-must-try {
+  background: var(--sb-gold);
+  color: var(--sb-cocoa);
+  border-color: var(--sb-cocoa);
+  box-shadow: 0 4px 10px rgba(59, 36, 23, 0.22);
+}
 .product-card .btn-messenger { box-shadow: none; }
 .btn-sm, .btn.btn-sm { border-radius: 999px; }
 
