@@ -523,8 +523,6 @@ p.section-kicker { color: #FFF8ED; }
 }
 .menu-section h2 { color: var(--sb-cocoa); }
 .menu-section .section-note { color: var(--sb-brown); font-weight: 600; }
-.watch-kicker { color: var(--sb-red); letter-spacing: 0.16em; }
-.watch-frame { border: 6px solid var(--sb-cream-2); box-shadow: 0 10px 24px rgba(87, 27, 2, 0.14); }
 
 /* ---------- Guides ---------- */
 .prose h2 { color: var(--sb-cocoa); }
@@ -653,7 +651,6 @@ body { font-size: 17px; line-height: 1.6; }
 .hero-kicker,
 p.section-kicker { font-size: 0.8125rem; }
 .guide-kicker { font-size: 0.8125rem; }
-.watch-kicker { font-size: 0.8125rem; }
 .badge { font-size: 0.8125rem; }
 .brand-tag { font-size: 0.8125rem; }
 .hero-facts span { font-size: 0.8125rem; }
@@ -714,7 +711,7 @@ p.reviews-label { font-size: 0.8125rem; }
 }
 
 .reviews-find > p { font-size: 0.8125rem; }
-.guide-figure figcaption, .guide-products figcaption, .watch-item figcaption { font-size: 0.95rem; line-height: 1.5; }
+.guide-figure figcaption, .guide-products figcaption { font-size: 0.95rem; line-height: 1.5; }
 .site-footer h3 { font-size: 0.95rem; }
 
 /* Readability pass, round 2: remaining 14px secondary text -> 15px */
