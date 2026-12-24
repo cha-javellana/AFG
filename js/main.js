@@ -206,6 +206,41 @@
     start();
   }
 
+  var holidayZoom = document.querySelectorAll("[data-holiday-zoom]");
+  var holidayBox = document.getElementById("holiday-lightbox");
+  if (holidayZoom.length && holidayBox) {
+    var holidayImg = holidayBox.querySelector("img");
+    var holidayClose = holidayBox.querySelector("[data-holiday-close]");
+    var lastHolidayTrigger = null;
+    function openHoliday(src, alt, trigger) {
+      if (holidayImg && src) holidayImg.src = src;
+      if (holidayImg && alt) holidayImg.alt = alt;
+      holidayBox.hidden = false;
+      document.body.classList.add("holiday-lightbox-open");
+      lastHolidayTrigger = trigger || null;
+      if (holidayClose) holidayClose.focus();
+    }
+    function closeHoliday() {
+      holidayBox.hidden = true;
+      document.body.classList.remove("holiday-lightbox-open");
+      if (lastHolidayTrigger) lastHolidayTrigger.focus();
+    }
+    holidayZoom.forEach(function (link) {
+      link.addEventListener("click", function (event) {
+        event.preventDefault();
+        var img = link.querySelector("img");
+        openHoliday(link.getAttribute("href"), img ? img.getAttribute("alt") : "", link);
+      });
+    });
+    if (holidayClose) holidayClose.addEventListener("click", closeHoliday);
+    holidayBox.addEventListener("click", function (event) {
+      if (event.target === holidayBox) closeHoliday();
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && !holidayBox.hidden) closeHoliday();
+    });
+  }
+
   var deliveryCta = document.getElementById("delivery-cta");
   var messengerFab = document.querySelector(".messenger-fab");
   if (deliveryCta && messengerFab && "IntersectionObserver" in window) {

@@ -780,3 +780,151 @@ p.reviews-label { font-size: 0.8125rem; }
     line-height: 1.15;
   }
 }
+
+/* ---------- Holiday store hours ---------- */
+.holiday-hours-section {
+  padding: 1.5rem 0 0.5rem;
+  scroll-margin-top: calc(var(--nav-h) + 16px);
+}
+.holiday-hours-section-menu {
+  padding: 1.25rem 0 0.5rem;
+  scroll-margin-top: calc(var(--nav-h) + 72px);
+}
+.holiday-hours-card {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.92fr) minmax(280px, 1.08fr);
+  gap: 1.5rem 1.75rem;
+  align-items: center;
+  background: var(--sb-cream-2);
+  border: 3px solid var(--sb-gold);
+  border-radius: 30px;
+  box-shadow: 0 14px 32px rgba(87, 27, 2, 0.10);
+  padding: 1.25rem 1.35rem 1.4rem;
+}
+.holiday-hours-figure {
+  margin: 0;
+  min-width: 0;
+}
+.holiday-hours-zoom {
+  display: block;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 6px solid var(--sb-peach);
+  background: #fffdf6;
+  box-shadow: 0 8px 20px rgba(87, 27, 2, 0.10);
+}
+.holiday-hours-zoom img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.holiday-hours-hint {
+  margin: 0.55rem 0 0;
+  text-align: center;
+  color: var(--sb-brown);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+.holiday-hours-copy { min-width: 0; }
+.holiday-hours-copy .section-kicker {
+  margin: 0 0 0.35rem;
+}
+.holiday-hours-copy h2 {
+  margin: 0 0 0.75rem;
+  color: var(--sb-red);
+  font-size: clamp(1.55rem, 3.1vw, 2.15rem);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.holiday-hours-list {
+  list-style: none;
+  margin: 0 0 0.9rem;
+  padding: 0;
+  display: grid;
+  gap: 0.45rem;
+}
+.holiday-hours-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 0.6rem;
+  align-items: center;
+  background: var(--sb-cream);
+  border: 2px solid var(--sb-line);
+  border-radius: 14px;
+  padding: 0.55rem 0.75rem;
+  color: var(--sb-cocoa);
+  font-weight: 700;
+}
+.holiday-hours-list li span {
+  color: var(--sb-cocoa);
+  font-weight: 800;
+}
+.holiday-hours-list li.is-closed {
+  background: #fbe3d2;
+  border-color: #f0c2b4;
+}
+.holiday-hours-list li.is-closed strong {
+  color: var(--sb-red);
+}
+.holiday-hours-note {
+  margin: 0 0 1rem;
+  color: var(--sb-brown);
+  font-weight: 700;
+  line-height: 1.45;
+}
+.holiday-hours-copy .btn { min-height: 46px; }
+.holiday-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 400;
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+  background: rgba(42, 22, 12, 0.82);
+}
+.holiday-lightbox[hidden] { display: none; }
+.holiday-lightbox img {
+  width: min(92vw, 720px);
+  max-height: 88vh;
+  object-fit: contain;
+  border-radius: 18px;
+  border: 4px solid var(--sb-peach);
+  background: #fffdf6;
+}
+.holiday-lightbox-close {
+  position: absolute;
+  top: 0.85rem;
+  right: 0.85rem;
+  width: 2.6rem;
+  height: 2.6rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--sb-gold);
+  color: var(--sb-cocoa-deep);
+  font-size: 1.5rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+body.holiday-lightbox-open { overflow: hidden; }
+@media (max-width: 900px) {
+  .holiday-hours-card {
+    grid-template-columns: 1fr;
+    gap: 1.1rem;
+    padding: 1rem 0.95rem 1.15rem;
+    border-radius: 24px;
+  }
+  .holiday-hours-figure {
+    max-width: 26rem;
+    margin-inline: auto;
+    width: 100%;
+  }
+  .holiday-hours-copy h2 { font-size: 1.7rem; }
+  .holiday-hours-section { padding-bottom: 1.25rem; }
+}
+@media (max-width: 520px) {
+  .holiday-hours-list li {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+    padding: 0.6rem 0.75rem;
+  }
+}
