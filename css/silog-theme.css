@@ -903,6 +903,71 @@ p.reviews-label { font-size: 0.8125rem; }
   color: var(--sb-cocoa-deep);
   border-color: #c9840d;
 }
+.notice-opt2 {
+  display: grid;
+  grid-template-columns: 8.4rem minmax(0, 1fr);
+  width: 100%;
+  overflow: hidden;
+  background: #FFFDF8;
+  color: #3B2417;
+  border: 2px solid #F0D9B0;
+  border-radius: 24px;
+  box-shadow: 0 10px 22px rgba(87, 27, 2, 0.08);
+}
+.notice-opt2-ribbon {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 0.45rem;
+  padding: 1.15rem 0.7rem;
+  background: #F5A218;
+  color: #3B2417;
+  text-align: center;
+}
+.notice-opt2-closed {
+  margin: 0;
+  font-family: "Nunito", sans-serif;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+.notice-opt2-ribbon time {
+  display: grid;
+  gap: 0.1rem;
+}
+.notice-opt2-ribbon time span {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+.notice-opt2-ribbon time strong {
+  font-family: "DM Serif Display", serif;
+  font-size: 1.7rem;
+  font-weight: 400;
+  line-height: 1;
+}
+.notice-opt2-copy {
+  padding: 1.15rem 1.3rem 1.25rem;
+}
+.notice-opt2-kicker {
+  margin: 0 0 0.3rem;
+  color: #8B4F2B;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+.notice-opt2-copy h2 {
+  margin: 0 0 0.4rem;
+  color: #3B2417;
+  font-size: clamp(1.65rem, 3.2vw, 2.2rem);
+  line-height: 1.12;
+}
+.notice-opt2-open {
+  margin: 0 0 0.95rem;
+  color: #3B2417;
+  font-size: 1.02rem;
+  font-weight: 800;
+  line-height: 1.4;
+}
 .menu-price-effective {
   margin: 0.85rem 0 0.15rem;
   color: var(--sb-brown);
@@ -1038,6 +1103,22 @@ body.holiday-lightbox-open { overflow: hidden; }
   }
   .holiday-hours-copy h2 { font-size: 1.7rem; }
   .holiday-hours-section { padding-bottom: 1.25rem; }
+}
+@media (max-width: 700px) {
+  .notice-opt2 {
+    grid-template-columns: 1fr;
+  }
+  .notice-opt2-ribbon {
+    grid-template-columns: auto auto;
+    justify-content: start;
+    justify-items: start;
+    gap: 0.85rem;
+    padding: 0.85rem 1rem;
+  }
+  .notice-opt2-ribbon time {
+    justify-items: start;
+    text-align: left;
+  }
 }
 @media (max-width: 520px) {
   .store-closure-actions {
