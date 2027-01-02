@@ -903,6 +903,47 @@ p.reviews-label { font-size: 0.8125rem; }
   color: var(--sb-cocoa-deep);
   border-color: #c9840d;
 }
+.notice-opt1 {
+  background: #3B2417;
+  color: #FFF6E4;
+  border-color: #F5A218;
+  box-shadow: 0 14px 28px rgba(42, 22, 12, 0.22);
+}
+.notice-opt1 .store-closure-date time {
+  background: #FFF6E4;
+  color: #3B2417;
+  border-color: #F5A218;
+  box-shadow: 0 6px 0 rgba(245, 162, 24, 0.35);
+}
+.notice-opt1 .store-closure-dow {
+  background: #F5A218;
+  color: #3B2417;
+}
+.notice-opt1 .store-closure-kicker { color: #F5A218; }
+.notice-opt1 .store-closure-copy h2,
+.notice-opt1 .store-closure-open { color: #FFF6E4; }
+.notice-opt1-btn {
+  background: #F5A218;
+  color: #3B2417;
+  border-color: #c9840d;
+  box-shadow: 0 4px 0 rgba(245, 162, 24, 0.28);
+}
+.notice-opt1-btn:hover {
+  background: #ffb53a;
+  color: #3B2417;
+  border-color: #c9840d;
+}
+.notice-opt1-btn-secondary {
+  background: transparent;
+  color: #FFF6E4;
+  border-color: #F5A218;
+  box-shadow: none;
+}
+.notice-opt1-btn-secondary:hover {
+  background: #F5A218;
+  color: #3B2417;
+  border-color: #F5A218;
+}
 .menu-price-effective {
   margin: 0.85rem 0 0.15rem;
   color: var(--sb-brown);
