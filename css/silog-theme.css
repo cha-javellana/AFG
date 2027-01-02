@@ -801,6 +801,10 @@ p.reviews-label { font-size: 0.8125rem; }
   box-shadow: 0 14px 32px rgba(87, 27, 2, 0.10);
   padding: 1.25rem 1.35rem 1.4rem;
 }
+.holiday-hours-card-notice {
+  grid-template-columns: 1fr;
+  max-width: 42rem;
+}
 .holiday-hours-figure {
   margin: 0;
   min-width: 0;
