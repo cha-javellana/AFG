@@ -805,6 +805,104 @@ p.reviews-label { font-size: 0.8125rem; }
   grid-template-columns: 1fr;
   max-width: 42rem;
 }
+.store-closure-section {
+  padding: 1.35rem 0 0.35rem;
+  scroll-margin-top: calc(var(--nav-h) + 16px);
+}
+.store-closure-section-menu {
+  padding: 1.15rem 0 0.2rem;
+  scroll-margin-top: calc(var(--nav-h) + 72px);
+}
+.store-closure-banner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1.15rem 1.4rem;
+  align-items: center;
+  width: 100%;
+  background: var(--sb-red);
+  color: var(--sb-cream);
+  border: 3px solid var(--sb-gold);
+  border-radius: 28px;
+  box-shadow: 0 16px 34px rgba(87, 27, 2, 0.18);
+  padding: 1.2rem 1.35rem 1.3rem;
+}
+.store-closure-date {
+  margin: 0;
+}
+.store-closure-date time {
+  display: grid;
+  justify-items: center;
+  min-width: 6.4rem;
+  overflow: hidden;
+  background: var(--sb-cream);
+  color: var(--sb-cocoa);
+  border: 3px solid var(--sb-gold);
+  border-radius: 18px;
+  box-shadow: 0 8px 0 rgba(42, 22, 12, 0.18);
+}
+.store-closure-dow {
+  display: block;
+  width: 100%;
+  padding: 0.38rem 0.7rem 0.28rem;
+  background: var(--sb-cocoa);
+  color: var(--sb-cream);
+  font-family: "Nunito", sans-serif;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-align: center;
+}
+.store-closure-day {
+  display: block;
+  padding: 0.45rem 0.75rem 0.55rem;
+  font-family: "DM Serif Display", serif;
+  font-size: 1.55rem;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+.store-closure-copy { min-width: 0; }
+.store-closure-kicker {
+  margin: 0 0 0.28rem;
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.store-closure-copy h2 {
+  margin: 0 0 0.4rem;
+  color: #fff;
+  font-size: clamp(1.7rem, 3.4vw, 2.35rem);
+  line-height: 1.12;
+  text-wrap: balance;
+}
+.store-closure-open {
+  margin: 0 0 0.95rem;
+  color: var(--sb-cream);
+  font-size: 1.05rem;
+  font-weight: 800;
+  line-height: 1.4;
+}
+.store-closure-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+.store-closure-actions .btn {
+  min-height: 48px;
+}
+.store-closure-actions .btn-gold {
+  background: var(--sb-gold);
+  color: var(--sb-cocoa-deep);
+  border-color: #c9840d;
+  box-shadow: 0 4px 0 rgba(42, 22, 12, 0.35);
+}
+.store-closure-actions .btn-gold:hover {
+  background: #ffb53a;
+  color: var(--sb-cocoa-deep);
+  border-color: #c9840d;
+}
 .menu-price-effective {
   margin: 0.85rem 0 0.15rem;
   color: var(--sb-brown);
@@ -918,6 +1016,15 @@ p.reviews-label { font-size: 0.8125rem; }
 }
 body.holiday-lightbox-open { overflow: hidden; }
 @media (max-width: 900px) {
+  .store-closure-banner {
+    grid-template-columns: 1fr;
+    justify-items: start;
+    gap: 0.95rem;
+    padding: 1.05rem 1rem 1.15rem;
+    border-radius: 24px;
+  }
+  .store-closure-copy h2 { font-size: 1.7rem; }
+  .store-closure-section { padding-bottom: 1.1rem; }
   .holiday-hours-card {
     grid-template-columns: 1fr;
     gap: 1.1rem;
@@ -933,6 +1040,11 @@ body.holiday-lightbox-open { overflow: hidden; }
   .holiday-hours-section { padding-bottom: 1.25rem; }
 }
 @media (max-width: 520px) {
+  .store-closure-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .store-closure-actions .btn { width: 100%; }
   .holiday-hours-list li {
     grid-template-columns: 1fr;
     gap: 0.15rem;
