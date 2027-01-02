@@ -819,11 +819,11 @@ p.reviews-label { font-size: 0.8125rem; }
   gap: 1.15rem 1.4rem;
   align-items: center;
   width: 100%;
-  background: var(--sb-red);
-  color: var(--sb-cream);
-  border: 3px solid var(--sb-gold);
+  background: linear-gradient(135deg, #FFF6E4 0%, #FFF6E4 42%, #FFE3B0 100%);
+  color: #3B2417;
+  border: 3px solid #F5A218;
   border-radius: 28px;
-  box-shadow: 0 16px 34px rgba(87, 27, 2, 0.18);
+  box-shadow: 0 10px 24px rgba(87, 27, 2, 0.10);
   padding: 1.2rem 1.35rem 1.3rem;
 }
 .store-closure-date {
@@ -844,8 +844,8 @@ p.reviews-label { font-size: 0.8125rem; }
   display: block;
   width: 100%;
   padding: 0.38rem 0.7rem 0.28rem;
-  background: var(--sb-cocoa);
-  color: var(--sb-cream);
+  background: #F5A218;
+  color: #3B2417;
   font-family: "Nunito", sans-serif;
   font-size: 0.82rem;
   font-weight: 800;
@@ -864,7 +864,7 @@ p.reviews-label { font-size: 0.8125rem; }
 .store-closure-copy { min-width: 0; }
 .store-closure-kicker {
   margin: 0 0 0.28rem;
-  color: #fff;
+  color: #D62829;
   font-size: 0.82rem;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -872,14 +872,14 @@ p.reviews-label { font-size: 0.8125rem; }
 }
 .store-closure-copy h2 {
   margin: 0 0 0.4rem;
-  color: #fff;
+  color: #3B2417;
   font-size: clamp(1.7rem, 3.4vw, 2.35rem);
   line-height: 1.12;
   text-wrap: balance;
 }
 .store-closure-open {
   margin: 0 0 0.95rem;
-  color: var(--sb-cream);
+  color: #3B2417;
   font-size: 1.05rem;
   font-weight: 800;
   line-height: 1.4;
